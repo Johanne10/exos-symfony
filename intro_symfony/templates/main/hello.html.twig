@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Bonjour {{ name }}{% endblock %}
+
+{% block body %}
+<nav>
+    <ul>
+        <li><a href="{{ path('app_home') }}">Accueil</a></li>
+        <li><a href="{{ path('app_about') }}">À propos</a></li>
+        <li><a href="{{ path('app_contact') }}">Contact</a></li>
+    </ul>
+</nav>
+
+<h1>Bonjour {{ name }}</h1>
+<p>Bienvenue sur notre site!</p>
+{% endblock %}

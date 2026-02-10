@@ -1,0 +1,17 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block body %}
+<nav>
+    <ul>
+        <li><a href="{{ path('app_home') }}">Accueil</a></li>
+        <li><a href="{{ path('app_about') }}">À propos</a></li>
+        <li><a href="{{ path('app_contact') }}">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- 3. Afficher dans la vue avec la syntaxe Twig -->
+<h1>Bonjour {{ prenom }} {{ nom }}, aujourd'hui nous sommes le {{ date|date('d/m') }}</h1>
+<p>Bienvenue sur notre site!</p>
+{% endblock %}

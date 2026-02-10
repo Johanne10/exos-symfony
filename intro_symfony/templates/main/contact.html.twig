@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block body %}
+<nav>
+    <ul>
+        <li><a href="{{ path('app_home') }}">Accueil</a></li>
+        <li><a href="{{ path('app_about') }}">À propos</a></li>
+        <li><a href="{{ path('app_contact') }}">Contact</a></li>
+    </ul>
+</nav>
+
+<h1>Nous contacter</h1>
+<p>Email: contact@example.com</p>
+<p>Téléphone: +33 1 23 45 67 89</p>
+<p>Adresse: 123 Rue de la Paix, 75000 Paris</p>
+{% endblock %}
