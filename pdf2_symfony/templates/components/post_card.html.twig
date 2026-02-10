@@ -1,0 +1,13 @@
+<article>
+  <h2>{{ post.title|upper }}</h2>
+
+  <p>{{ post.content|slice(0, 50) ~ '...' }}</p>
+
+  <small>
+    Publié le {{ post.publishedAt|date('d/m/Y') }}
+  </small>
+
+  <br>
+  <a href="/blog/{{ post.id }}">Lire la suite</a>
+</article>
+<hr>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Site Symfony{% endblock %}</title>
+</head>
+<body>
+  <nav>
+    <a href="{{ path('home') }}">Accueil</a> |
+    <a href="{{ path('blog_list') }}">Blog</a> |
+    <a href="{{ path('contact') }}">Contact</a>
+  </nav>
+
+  <hr>
+
+  {% block body %}{% endblock %}
+</body>
+</html>

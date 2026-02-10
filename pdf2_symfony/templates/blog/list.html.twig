@@ -1,0 +1,17 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Blog{% endblock %}
+
+{% block body %}
+<h1>Blog</h1>
+
+{% if posts|length == 0 %}
+  <p>Aucun article.</p>
+{% else %}
+
+  {% for post in posts %}
+    {% include 'components/post_card.html.twig' with { post: post } %}
+  {% endfor %}
+
+{% endif %}
+{% endblock %}

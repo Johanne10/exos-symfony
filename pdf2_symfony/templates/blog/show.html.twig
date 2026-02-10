@@ -1,0 +1,12 @@
+<h1>{{ post.title }}</h1>
+
+<p><strong>Auteur :</strong> {{ post.author }}</p>
+<p><strong>Date :</strong> {{ post.publishedAt|date('d/m/Y') }}</p>
+
+{% if post.publishedAt > date('-7 days') %}
+    <p><em>Nouveau </em></p>
+{% endif %}
+
+<p>{{ post.content }}</p>
+
+<a href="/blog">← Retour au blog</a>
